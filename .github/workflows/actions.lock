@@ -8,21 +8,21 @@ workflows:
         - 'codecov/codecov-action@v7.1.1'
         - 'dart-lang/setup-dart@v1.8.1'
         - 'sonarsource/sonarqube-scan-action@v8.5.1'
-        - 'step-security/harden-runner@v2.22.3'
+        - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/dependency-review.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/dependency-review-action@v5.0.0'
-        - 'step-security/harden-runner@v2.22.3'
+        - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/publish.yml': []
     '.github/workflows/scorecards.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
         - 'github/codeql-action@v4.39.5'
         - 'ossf/scorecard-action@v2.6.0'
-        - 'step-security/harden-runner@v2.22.3'
+        - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/semantic-pull-request.yml':
         - 'amannn/action-semantic-pull-request@v6.1.4'
-        - 'step-security/harden-runner@v2.22.3'
+        - 'step-security/harden-runner@v2.24.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -76,8 +76,8 @@ dependencies:
         commit: 'sha1-70bad232163b09d998ea0707ee80c0ec80798c16'
         owner_id: 545988
         repo_id: 366408409
-    'step-security/harden-runner@v2.22.3':
-        ref: 'v2.22.3'
-        commit: 'sha1-46b06cea07f9e64621fdf066ba77ac6915163d43'
+    'step-security/harden-runner@v2.24.0':
+        ref: 'v2.24.0'
+        commit: 'sha1-a0aec960f8e7f7f2a0335a089fb53d28a4bedeab'
         owner_id: 88700172
         repo_id: 422287306
