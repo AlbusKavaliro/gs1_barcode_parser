@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'codecov/codecov-action@v7.1.1'
         - 'dart-lang/setup-dart@v1.8.2'
-        - 'sonarsource/sonarqube-scan-action@v8.5.1'
+        - 'sonarsource/sonarqube-scan-action@v9.0.0'
         - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/dependency-review.yml':
         - 'actions/checkout@v7.0.1'
@@ -71,9 +71,9 @@ dependencies:
         commit: 'sha1-23f22cd43608bae7a1f1fa2603d7314dee9538a5'
         owner_id: 67707773
         repo_id: 421101922
-    'sonarsource/sonarqube-scan-action@v8.5.1':
-        ref: 'v8.5.1'
-        commit: 'sha1-70bad232163b09d998ea0707ee80c0ec80798c16'
+    'sonarsource/sonarqube-scan-action@v9.0.0':
+        ref: 'v9.0.0'
+        commit: 'sha1-df8fcbf68e4d0aa897a60b23717c13dec6bfe079'
         owner_id: 545988
         repo_id: 366408409
     'step-security/harden-runner@v2.24.0':
